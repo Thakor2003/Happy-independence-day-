@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Happy Independence Day 2026 | An India Story</title>
+<meta name="description" content="A cinematic journey through India's past, present and future — 15 August 2026.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Grain / vignette overlays -->
+<div class="grain" aria-hidden="true"></div>
+<canvas id="tricolor-canvas" aria-hidden="true"></canvas>
+
+<!-- Loader -->
+<div id="loader" aria-hidden="true">
+  <div class="loader-chakra">
+    <svg viewBox="0 0 100 100"><use href="#chakra-symbol"></use></svg>
+  </div>
+  <p class="loader-text">भारत<span>&nbsp;·&nbsp;India</span></p>
+</div>
+
+<!-- Reusable Ashoka Chakra symbol -->
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="chakra-symbol" viewBox="0 0 100 100">
+    <circle cx="50" cy="50" r="46" fill="none" stroke="currentColor" stroke-width="2.2"/>
+    <circle cx="50" cy="50" r="4.2" fill="currentColor"/>
+    <g id="chakra-spokes"></g>
+  </symbol>
+</svg>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-nav" id="site-nav">
+  <div class="nav-inner">
+    <a href="#hero" class="nav-mark">
+      <span class="mark-dot" aria-hidden="true"></span> Azadi 2026
+    </a>
+    <nav aria-label="Section navigation" class="nav-links">
+      <a href="#story">Story</a>
+      <a href="#legends">Legends</a>
+      <a href="#unity">Unity</a>
+      <a href="#heroes">Heroes</a>
+      <a href="#tomorrow">Tomorrow</a>
+      <a href="#celebrate" class="nav-cta">Celebrate</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section id="hero" class="hero" aria-label="Introduction">
+    <div class="hero-sky" aria-hidden="true">
+      <div class="sun-glow"></div>
+      <div class="light-rays"></div>
+      <div class="particles-field" id="hero-particles"></div>
+    </div>
+
+    <div class="hero-chakra" aria-hidden="true">
+      <svg viewBox="0 0 100 100" id="hero-chakra-svg"><use href="#chakra-symbol"></use></svg>
+    </div>
+
+    <div class="hero-content">
+      <p class="eyebrow reveal-up">15 AUGUST 2026</p>
+      <h1 class="hero-title">
+        <span class="line reveal-up" data-delay="1">Happy</span>
+        <span class="line reveal-up gradient-tricolor" data-delay="2">Independence Day</span>
+      </h1>
+      <p class="hero-subtitle reveal-up" data-delay="3">Celebrating the spirit of freedom, unity and a new India.</p>
+
+      <div class="hero-ctas reveal-up" data-delay="4">
+        <a href="#unity" class="btn btn-primary">
+          <span>Explore India</span>
+        </a>
+        <a href="#celebrate" class="btn btn-ghost">
+          <span>Celebrate Freedom</span>
+        </a>
+      </div>
+    </div>
+
+    <a href="#flag" class="scroll-indicator reveal-up" data-delay="5" aria-label="Scroll to explore">
+      <span>Scroll to Explore</span>
+      <span class="scroll-line" aria-hidden="true"></span>
+    </a>
+  </section>
+
+  <!-- ============ FLAG ============ -->
+  <section id="flag" class="flag-section" aria-label="The Indian flag">
+    <div class="section-inner">
+      <p class="eyebrow center reveal">The Tiranga</p>
+      <h2 class="section-title center reveal">A flag stitched from a century of courage</h2>
+      <div class="flag-wrap reveal-scale">
+        <canvas id="flag-canvas" role="img" aria-label="Waving Indian national flag with the Ashoka Chakra"></canvas>
+        <div class="flagpole" aria-hidden="true"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FREEDOM STORY / TIMELINE ============ -->
+  <section id="story" class="story-section" aria-label="From struggle to freedom">
+    <div class="section-inner">
+      <p class="eyebrow center reveal">The Long Road</p>
+      <h2 class="section-title center reveal">From Struggle to Freedom</h2>
+
+      <ol class="timeline" id="timeline">
+        <li class="timeline-item reveal" data-year="1857">
+          <div class="timeline-year">1857</div>
+          <div class="timeline-card">
+            <h3>First War of Independence</h3>
+            <p>Sepoys and civilians across northern and central India rose against East India Company rule, igniting a movement for self-governance that would span nine decades.</p>
+          </div>
+        </li>
+        <li class="timeline-item reveal" data-year="1919">
+          <div class="timeline-year">1919</div>
+          <div class="timeline-card">
+            <h3>Jallianwala Bagh</h3>
+            <p>Peaceful gatherers in Amritsar faced a brutal massacre under colonial orders — a tragedy that hardened the nation's resolve for freedom.</p>
+          </div>
+        </li>
+        <li class="timeline-item reveal" data-year="1930">
+          <div class="timeline-year">1930</div>
+          <div class="timeline-card">
+            <h3>Dandi March</h3>
+            <p>Mahatma Gandhi led a 24-day march to the sea to defy the salt tax, turning a simple act of self-reliance into a nationwide movement of civil disobedience.</p>
+          </div>
+        </li>
+        <li class="timeline-item reveal" data-year="1942">
+          <div class="timeline-year">1942</div>
+          <div class="timeline-card">
+            <h3>Quit India Movement</h3>
+            <p>With the call of "Do or Die," millions joined a mass movement demanding an end to British rule, marking the final decisive push toward independence.</p>
+          </div>
+        </li>
+        <li class="timeline-item reveal" data-year="1947">
+          <div class="timeline-year">1947</div>
+          <div class="timeline-card final">
+            <h3>Independence</h3>
+            <p>At the stroke of midnight on 15 August, India awoke to life and freedom — a tryst with destiny fulfilled after generations of sacrifice.</p>
+          </div>
+        </li>
+      </ol>
+      <div class="timeline-track" aria-hidden="true"><div class="timeline-progress" id="timeline-progress"></div></div>
+    </div>
+  </section>
+
+  <!-- ============ FREEDOM FIGHTERS ============ -->
+  <section id="legends" class="legends-section" aria-label="Legends who inspired a nation">
+    <div class="section-inner">
+      <p class="eyebrow center reveal">Legends Who Inspired a Nation</p>
+      <h2 class="section-title center reveal">The voices that gave freedom its shape</h2>
+
+      <div class="legends-grid">
+        <article class="legend-card reveal">
+          <div class="legend-portrait" data-initials="MG" aria-hidden="true"></div>
+          <h3>Mahatma Gandhi</h3>
+          <p>Championed non-violence and civil disobedience, leading India's freedom struggle with truth as his weapon.</p>
+        </article>
+        <article class="legend-card reveal">
+          <div class="legend-portrait" data-initials="SB" aria-hidden="true"></div>
+          <h3>Subhas Chandra Bose</h3>
+          <p>Rallied the Indian National Army with the cry "Give me blood, and I shall give you freedom."</p>
+        </article>
+        <article class="legend-card reveal">
+          <div class="legend-portrait" data-initials="BS" aria-hidden="true"></div>
+          <h3>Bhagat Singh</h3>
+          <p>A young revolutionary whose fearless defiance and sacrifice ignited a generation's fight for freedom.</p>
+        </article>
+        <article class="legend-card reveal">
+          <div class="legend-portrait" data-initials="VP" aria-hidden="true"></div>
+          <h3>Sardar Vallabhbhai Patel</h3>
+          <p>The "Iron Man of India" who united over 500 princely states into a single, integrated nation.</p>
+        </article>
+        <article class="legend-card reveal">
+          <div class="legend-portrait" data-initials="RL" aria-hidden="true"></div>
+          <h3>Rani Lakshmibai</h3>
+          <p>The warrior Queen of Jhansi, who fought valiantly against colonial forces in the 1857 uprising.</p>
+        </article>
+        <article class="legend-card reveal">
+          <div class="legend-portrait" data-initials="CA" aria-hidden="true"></div>
+          <h3>Chandrashekhar Azad</h3>
+          <p>Vowed never to be captured alive, embodying uncompromising resistance to colonial rule.</p>
+        </article>
+        <article class="legend-card reveal">
+          <div class="legend-portrait" data-initials="BA" aria-hidden="true"></div>
+          <h3>Dr. B. R. Ambedkar</h3>
+          <p>Chief architect of the Indian Constitution, who built the framework for equality and justice in a free India.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ UNITY IN DIVERSITY ============ -->
+  <section id="unity" class="unity-section" aria-label="Unity in diversity">
+    <div class="section-inner">
+      <p class="eyebrow center reveal">One Nation. One Spirit.</p>
+      <h2 class="section-title center reveal">Different cultures. Different languages. One India.</h2>
+
+      <div class="unity-grid">
+        <div class="unity-card reveal"><span class="unity-icon" aria-hidden="true">◆</span><h3>Culture</h3><p>Millennia of tradition woven into everyday life.</p></div>
+        <div class="unity-card reveal"><span class="unity-icon" aria-hidden="true">आ</span><h3>Languages</h3><p>22 official languages, hundreds of dialects, one voice.</p></div>
+        <div class="unity-card reveal"><span class="unity-icon" aria-hidden="true">✦</span><h3>Festivals</h3><p>Diwali, Eid, Christmas, Pongal — celebrated as one.</p></div>
+        <div class="unity-card reveal"><span class="unity-icon" aria-hidden="true">❖</span><h3>Food</h3><p>A cuisine that changes every few hundred kilometres.</p></div>
+        <div class="unity-card reveal"><span class="unity-icon" aria-hidden="true">☖</span><h3>Traditional Clothing</h3><p>Sarees, turbans, mekhelas — a mosaic of identity.</p></div>
+        <div class="unity-card reveal"><span class="unity-icon" aria-hidden="true">♫</span><h3>Music</h3><p>From Carnatic ragas to folk beats of the northeast.</p></div>
+        <div class="unity-card reveal"><span class="unity-icon" aria-hidden="true">✺</span><h3>Dance</h3><p>Bharatanatyam, Kathak, Bihu — stories told in motion.</p></div>
+        <div class="unity-card reveal"><span class="unity-icon" aria-hidden="true">⌂</span><h3>Heritage</h3><p>Monuments and living traditions spanning centuries.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SALUTE TO OUR HEROES ============ -->
+  <section id="heroes" class="heroes-section" aria-label="Salute to the guardians of our nation">
+    <div class="heroes-bg" aria-hidden="true"></div>
+    <div class="section-inner">
+      <p class="eyebrow center reveal light">Salute to the Guardians of Our Nation</p>
+      <h2 class="section-title center reveal light">They protect our borders so that we can build our future.</h2>
+
+      <div class="forces-grid">
+        <div class="force-card reveal">
+          <h3>Indian Army</h3>
+          <p>Standing watch over every frontier, in every terrain and every season.</p>
+        </div>
+        <div class="force-card reveal">
+          <h3>Indian Navy</h3>
+          <p>Guarding our coastlines and securing the seas that carry our future.</p>
+        </div>
+        <div class="force-card reveal">
+          <h3>Indian Air Force</h3>
+          <p>Commanding the skies with precision, courage and unwavering vigilance.</p>
+        </div>
+      </div>
+
+      <p class="jai-hind-moment reveal">Jai Hind 🇮🇳</p>
+    </div>
+  </section>
+
+  <!-- ============ INDIA 2047 / TOMORROW ============ -->
+  <section id="tomorrow" class="tomorrow-section" aria-label="India of tomorrow">
+    <div class="section-inner">
+      <p class="eyebrow center reveal">India of Tomorrow</p>
+      <h2 class="section-title center reveal">The India we dream of today is the India we build tomorrow.</h2>
+
+      <div class="future-grid">
+        <div class="future-card reveal"><span class="future-num">01</span><h3>Technology</h3><p>Building the digital backbone of a billion-strong economy.</p></div>
+        <div class="future-card reveal"><span class="future-num">02</span><h3>AI &amp; Innovation</h3><p>Solving problems at national scale with homegrown intelligence.</p></div>
+        <div class="future-card reveal"><span class="future-num">03</span><h3>Space Exploration</h3><p>From Chandrayaan to Gaganyaan — reaching for the stars.</p></div>
+        <div class="future-card reveal"><span class="future-num">04</span><h3>Digital India</h3><p>Bringing governance and opportunity to every village.</p></div>
+        <div class="future-card reveal"><span class="future-num">05</span><h3>Green Energy</h3><p>Powering growth while protecting the planet we call home.</p></div>
+        <div class="future-card reveal"><span class="future-num">06</span><h3>Startups</h3><p>A new generation of founders building for the world.</p></div>
+        <div class="future-card reveal"><span class="future-num">07</span><h3>Education</h3><p>Equipping every mind with the tools to shape tomorrow.</p></div>
+        <div class="future-card reveal"><span class="future-num">08</span><h3>Infrastructure</h3><p>Highways, rail and cities engineered for a rising nation.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CELEBRATION ============ -->
+  <section id="celebrate" class="celebrate-section" aria-label="Independence Day celebration">
+    <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+    <div class="section-inner center-content">
+      <p class="eyebrow center reveal">15 August 2026</p>
+      <h2 class="section-title center reveal">Let Freedom Shine</h2>
+      <p class="celebrate-sub reveal">Tap below and light up the sky for the nation.</p>
+      <button class="btn btn-primary btn-large reveal" id="celebrate-btn">
+        <span>Celebrate Independence 🇮🇳</span>
+      </button>
+      <p class="celebrate-msg" id="celebrate-msg" role="status" aria-live="polite"></p>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="footer-chakra" aria-hidden="true">
+    <svg viewBox="0 0 100 100"><use href="#chakra-symbol"></use></svg>
+  </div>
+  <div class="section-inner center-content">
+    <h2 class="footer-title">Happy Independence Day, India</h2>
+    <p class="footer-date">15 August 2026</p>
+    <p class="footer-quote">"Freedom is not just a celebration of our past, but a responsibility towards our future."</p>
+    <p class="footer-jaihind">Jai Hind 🇮🇳</p>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
